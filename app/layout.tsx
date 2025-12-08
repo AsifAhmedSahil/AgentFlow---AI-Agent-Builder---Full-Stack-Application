@@ -2,6 +2,7 @@ import type { Metadata } from "next";
 import { Geist, Geist_Mono } from "next/font/google";
 import "./globals.css";
 import {Outfit} from "next/font/google"
+import { ConvexClientProvider } from "./ConvexClientProvider";
 
 const outfit= Outfit({subsets:['latin']})
 
@@ -22,7 +23,7 @@ export default function RootLayout({
       <body
     className={outfit.className}
       >
-        {children}
+         <ConvexClientProvider>{children}</ConvexClientProvider>
       </body>
     </html>
   );
